@@ -4,6 +4,6 @@
 <rect x="0" y="0" width="12" height="112" rx="6" fill="url(#g)"/>
 <circle cx="1040" cy="12" r="105" fill="#FB923C" opacity=".12"/>
 <text x="42" y="42" fill="#FB923C" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">05 / PORTFOLIO</text>
-<text x="42" y="78" fill="#ffffff" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="1">WEEKLY AI + SRE ROADMAP</text>
-<text x="1055" y="72" text-anchor="end" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="15">One practical engineering project every week</text>
+<text x="42" y="78" fill="#ffffff" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="1">APPLIED AI + SRE PROJECTS</text>
+<text x="1055" y="72" text-anchor="end" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="15">Practical engineering • Demonstrable work</text>
 </svg>
