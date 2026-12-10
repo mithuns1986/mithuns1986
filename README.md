@@ -3,11 +3,11 @@
 <img src="./assets/profile-banner.svg" alt="Mithun S — SRE and Platform Engineering" width="100%"/>
 
 ### SRE & Platform Engineering Leader
-**AWS · Kubernetes · Terraform · Observability · FinOps · AI for SRE**
+**AWS · Kubernetes · Terraform · Observability · FinOps · Applied AI for SRE**
 
 [![GitHub](https://img.shields.io/badge/GitHub-mithuns1986-181717?style=for-the-badge&logo=github)](https://github.com/mithuns1986)
 [![Focus](https://img.shields.io/badge/FOCUS-Cloud%20%26%20Platform-2563EB?style=for-the-badge)](https://github.com/mithuns1986?tab=repositories)
-[![Building](https://img.shields.io/badge/BUILDING-AI%20%2B%20SRE-0891B2?style=for-the-badge)](https://github.com/mithuns1986/ai-sre-incident-triage)
+[![AI Engineering](https://img.shields.io/badge/HANDS--ON-AI%20%2B%20SRE-0891B2?style=for-the-badge)](https://github.com/mithuns1986/ai-sre-incident-triage)
 
 </div>
 
@@ -25,11 +25,11 @@ With **12+ years across AWS, DevOps and SRE**, I work at the intersection of pla
 
 <br/>
 
-<kbd>☁️ CLOUD & PLATFORM</kbd> &nbsp; <kbd>🛡️ RELIABILITY</kbd> &nbsp; <kbd>📈 FINOPS</kbd> &nbsp; <kbd>🤖 AI FOR SRE</kbd>
+<kbd>☁️ CLOUD & PLATFORM</kbd> &nbsp; <kbd>🛡️ RELIABILITY</kbd> &nbsp; <kbd>📈 FINOPS</kbd> &nbsp; <kbd>🤖 APPLIED AI</kbd>
 
 <br/><br/>
 
-**My current mission:** Build and publish one practical AI-powered SRE / DevOps project every week.
+**Current engineering focus:** Applying LLMs and AI-assisted analysis to real SRE workflows — incident triage, alert interpretation, operational context and actionable recommendations.
 
 </div>
 
@@ -43,10 +43,10 @@ With **12+ years across AWS, DevOps and SRE**, I work at the intersection of pla
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 AI SRE Incident Triage Assistant</h3>
-      <a href="https://github.com/mithuns1986/ai-sre-incident-triage"><img src="https://img.shields.io/badge/WEEK%2001-PUBLISHED-16A34A?style=for-the-badge" alt="Week 01 published"/></a>
-      <p>Turns alert context into evidence-led investigation guidance using FastAPI, rule-based analysis and optional LLM enrichment.</p>
-      <p><b>Python · FastAPI · Docker · Alertmanager · LLM</b></p>
-      <a href="https://github.com/mithuns1986/ai-sre-incident-triage">Explore repository →</a>
+      <a href="https://github.com/mithuns1986/ai-sre-incident-triage"><img src="https://img.shields.io/badge/HANDS--ON%20PROJECT-PUBLISHED-16A34A?style=for-the-badge" alt="Hands-on project published"/></a>
+      <p>Built a Python/FastAPI incident triage prototype that ingests Alertmanager alerts, identifies common failure signals, redacts common secret patterns and produces structured investigation guidance. Includes optional LLM enrichment.</p>
+      <p><b>Python · FastAPI · Alertmanager · Docker · LLM API integration</b></p>
+      <a href="https://github.com/mithuns1986/ai-sre-incident-triage">Explore source code, tests and architecture →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🔐 Docker SSL Automation Skill</h3>
@@ -60,7 +60,7 @@ With **12+ years across AWS, DevOps and SRE**, I work at the intersection of pla
 
 <div align="center">
 
-**Weekly AI + SRE series:** Incident intelligence · Kubernetes diagnosis · FinOps automation · Alert correlation · Terraform risk analysis
+**Applied AI areas:** LLM-assisted incident analysis · Alert context enrichment · Secret redaction · Structured troubleshooting recommendations · Operational automation
 
 </div>
 
@@ -107,8 +107,8 @@ With **12+ years across AWS, DevOps and SRE**, I work at the intersection of pla
       SLI · SLO · SLA · Incident Management · Prometheus · Grafana · New Relic · CloudWatch · Cost Optimization
     </td>
     <td align="center">
-      <h3>🤖 AI FOR OPERATIONS</h3>
-      LLM APIs · AI Agents · Incident Intelligence · AIOps · Operational Automation
+      <h3>🤖 APPLIED AI</h3>
+      LLM API Integration · Prompt Design · Structured LLM Outputs · AI-assisted Incident Analysis · Data Redaction
     </td>
   </tr>
 </table>
@@ -116,17 +116,17 @@ With **12+ years across AWS, DevOps and SRE**, I work at the intersection of pla
 <br/>
 
 <div align="center">
-  <img src="./assets/section-roadmap.svg" width="100%" alt="Weekly AI and SRE roadmap section"/>
+  <img src="./assets/section-roadmap.svg" width="100%" alt="AI engineering portfolio section"/>
 </div>
 
 <table>
-  <tr><th align="center">WEEK</th><th>PROJECT</th><th align="center">STATUS</th></tr>
-  <tr><td align="center">01</td><td>AI-powered SRE Incident Triage Assistant</td><td align="center">✅ Published</td></tr>
-  <tr><td align="center">02</td><td>Kubernetes Failure Diagnosis Agent</td><td align="center">🔜 Next</td></tr>
-  <tr><td align="center">03</td><td>AI Cloud Cost Optimization Advisor</td><td align="center">Planned</td></tr>
-  <tr><td align="center">04</td><td>Intelligent Alert Correlation Engine</td><td align="center">Planned</td></tr>
-  <tr><td align="center">05</td><td>Terraform Plan Risk Analyzer</td><td align="center">Planned</td></tr>
-  <tr><td align="center">06</td><td>AI-powered Postmortem Generator</td><td align="center">Planned</td></tr>
+  <tr><th align="center">PROJECT</th><th>ENGINEERING FOCUS</th><th align="center">STATUS</th></tr>
+  <tr><td>01 · AI SRE Incident Triage Assistant</td><td>Alert analysis, rule-based signals, optional LLM enrichment</td><td align="center">✅ Published</td></tr>
+  <tr><td>02 · Kubernetes Failure Diagnosis</td><td>Cluster events, pod symptoms and guided troubleshooting</td><td align="center">Planned</td></tr>
+  <tr><td>03 · AI Cloud Cost Advisor</td><td>Cost data analysis and optimization recommendations</td><td align="center">Planned</td></tr>
+  <tr><td>04 · Intelligent Alert Correlation</td><td>Alert grouping, noise reduction and incident context</td><td align="center">Planned</td></tr>
+  <tr><td>05 · Terraform Risk Analyzer</td><td>Infrastructure change review and risk explanations</td><td align="center">Planned</td></tr>
+  <tr><td>06 · AI Postmortem Assistant</td><td>Timeline synthesis and evidence-based incident reports</td><td align="center">Planned</td></tr>
 </table>
 
 <br/>
@@ -139,6 +139,6 @@ With **12+ years across AWS, DevOps and SRE**, I work at the intersection of pla
 
 <a href="https://github.com/mithuns1986"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20WORK-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
 
-**Interested in SRE leadership, Platform Engineering, Cloud Infrastructure, FinOps and practical AI-driven operations.**
+**Interested in SRE leadership, Platform Engineering, Cloud Infrastructure, FinOps and applying AI to production operations.**
 
 </div>
