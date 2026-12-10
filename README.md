@@ -5,83 +5,139 @@
 ### SRE & Platform Engineering Leader
 **AWS · Kubernetes · Terraform · Observability · FinOps · AI for SRE**
 
-[![GitHub](https://img.shields.io/badge/GitHub-mithuns1986-181717?style=flat-square&logo=github)](https://github.com/mithuns1986)
-[![Repositories](https://img.shields.io/badge/Focus-Cloud%20%26%20Platform%20Engineering-2563eb?style=flat-square)](https://github.com/mithuns1986?tab=repositories)
-[![AI Projects](https://img.shields.io/badge/Building-AI%20%2B%20SRE-0891b2?style=flat-square)](https://github.com/mithuns1986/ai-sre-incident-triage)
+[![GitHub](https://img.shields.io/badge/GitHub-mithuns1986-181717?style=for-the-badge&logo=github)](https://github.com/mithuns1986)
+[![Focus](https://img.shields.io/badge/FOCUS-Cloud%20%26%20Platform-2563EB?style=for-the-badge)](https://github.com/mithuns1986?tab=repositories)
+[![Building](https://img.shields.io/badge/BUILDING-AI%20%2B%20SRE-0891B2?style=for-the-badge)](https://github.com/mithuns1986/ai-sre-incident-triage)
 
 </div>
 
 ---
 
-<h2 align="center">👨‍💻 About Me</h2>
-
-<p align="center">
-  I build reliable, scalable and cost-efficient cloud platforms.<br/>
-  With 12+ years across AWS, DevOps and SRE, I work at the intersection of platform engineering,<br/>
-  production reliability, automation, observability and engineering leadership.<br/><br/>
-  🤖 Currently building one practical AI-powered SRE / DevOps project every week.
-</p>
-
-<h2 align="center">🚀 What I'm Building</h2>
+<div align="center">
+  <img src="./assets/section-about.svg" width="100%" alt="About me section"/>
+</div>
 
 <div align="center">
 
-| Project | What it does |
-|:--|:--|
-| [AI SRE Incident Triage Assistant](https://github.com/mithuns1986/ai-sre-incident-triage) | Turns alert context into evidence-led investigation guidance |
-| [Docker SSL Automation Skill](https://github.com/mithuns1986/docker-ssl-automation-skill) | Automates Let's Encrypt certificates for Docker + Nginx |
+I build **reliable, scalable and cost-efficient cloud platforms**.
+
+With **12+ years across AWS, DevOps and SRE**, I work at the intersection of platform engineering, production reliability, automation, observability and engineering leadership.
+
+<br/>
+
+<kbd>☁️ CLOUD & PLATFORM</kbd> &nbsp; <kbd>🛡️ RELIABILITY</kbd> &nbsp; <kbd>📈 FINOPS</kbd> &nbsp; <kbd>🤖 AI FOR SRE</kbd>
+
+<br/><br/>
+
+**My current mission:** Build and publish one practical AI-powered SRE / DevOps project every week.
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/section-building.svg" width="100%" alt="What I'm building section"/>
+</div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI SRE Incident Triage Assistant</h3>
+      <a href="https://github.com/mithuns1986/ai-sre-incident-triage"><img src="https://img.shields.io/badge/WEEK%2001-PUBLISHED-16A34A?style=for-the-badge" alt="Week 01 published"/></a>
+      <p>Turns alert context into evidence-led investigation guidance using FastAPI, rule-based analysis and optional LLM enrichment.</p>
+      <p><b>Python · FastAPI · Docker · Alertmanager · LLM</b></p>
+      <a href="https://github.com/mithuns1986/ai-sre-incident-triage">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔐 Docker SSL Automation Skill</h3>
+      <a href="https://github.com/mithuns1986/docker-ssl-automation-skill"><img src="https://img.shields.io/badge/DEVOPS-AUTOMATION-0284C7?style=for-the-badge" alt="DevOps automation"/></a>
+      <p>Reusable Let's Encrypt certificate provisioning and renewal automation for Docker Compose and Nginx.</p>
+      <p><b>Docker · Nginx · Certbot · Bash · Cron</b></p>
+      <a href="https://github.com/mithuns1986/docker-ssl-automation-skill">Explore repository →</a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
 
 **Weekly AI + SRE series:** Incident intelligence · Kubernetes diagnosis · FinOps automation · Alert correlation · Terraform risk analysis
 
 </div>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mithuns1986&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mithuns1986&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most used languages"/>
+  <img src="./assets/section-stats.svg" width="100%" alt="GitHub activity section"/>
 </div>
 
-<h2 align="center">🧰 Technology Stack</h2>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,python,bash,jenkins,githubactions,prometheus,grafana,linux,git,nginx,mysql&perline=8" alt="Technologies and tools"/>
-</div>
-
-<p align="center">
-  <b>Cloud & Platform</b><br/>
-  AWS · EKS · EC2 · S3 · IAM · VPC · RDS · Lambda · Docker · Kubernetes · Helm
-  <br/><br/>
-  <b>Infrastructure & Delivery</b><br/>
-  Terraform · Ansible · Jenkins · GitHub Actions · Argo CD · Python · Bash
-  <br/><br/>
-  <b>Reliability & FinOps</b><br/>
-  SLI · SLO · SLA · Incident Management · Prometheus · Grafana · New Relic · CloudWatch · Cost Optimization
-  <br/><br/>
-  <b>AI for Operations</b><br/>
-  LLM APIs · AI Agents · Incident Intelligence · AIOps · Operational Automation
-</p>
-
-<h2 align="center">🗺️ Weekly AI + SRE Roadmap</h2>
-
 <div align="center">
 
-| Week | Project |
-|:---:|:---|
-| 01 | ✅ AI-powered SRE Incident Triage Assistant |
-| 02 | Kubernetes Failure Diagnosis Agent |
-| 03 | AI Cloud Cost Optimization Advisor |
-| 04 | Intelligent Alert Correlation Engine |
-| 05 | Terraform Plan Risk Analyzer |
-| 06 | AI-powered Postmortem Generator |
+<a href="https://github.com/mithuns1986?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PUBLIC%20REPOSITORIES-2563EB?style=for-the-badge&logo=github" alt="Explore repositories"/></a>
+<a href="https://github.com/mithuns1986?tab=stars"><img src="https://img.shields.io/badge/DISCOVER-STARRED%20PROJECTS-CA8A04?style=for-the-badge&logo=github" alt="Starred projects"/></a>
+<a href="https://github.com/mithuns1986?tab=overview"><img src="https://img.shields.io/badge/VIEW-GITHUB%20ACTIVITY-0F766E?style=for-the-badge&logo=github" alt="GitHub activity"/></a>
+
+<p>Explore my repositories, commits and open-source work directly on GitHub.</p>
 
 </div>
 
-<h2 align="center">🤝 Connect</h2>
+<br/>
+
+<div align="center">
+  <img src="./assets/section-stack.svg" width="100%" alt="Technology stack section"/>
+</div>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,python,bash,jenkins,githubactions,prometheus,grafana,linux,git,nginx,mysql&perline=8" alt="Technology icons"/>
+</div>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3>☁️ CLOUD & PLATFORM</h3>
+      AWS · EKS · EC2 · S3 · IAM · VPC · RDS · Lambda · Docker · Kubernetes · Helm
+    </td>
+    <td align="center" width="50%">
+      <h3>⚙️ INFRASTRUCTURE & DELIVERY</h3>
+      Terraform · Ansible · Jenkins · GitHub Actions · Argo CD · Python · Bash
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>🛡️ RELIABILITY & FINOPS</h3>
+      SLI · SLO · SLA · Incident Management · Prometheus · Grafana · New Relic · CloudWatch · Cost Optimization
+    </td>
+    <td align="center">
+      <h3>🤖 AI FOR OPERATIONS</h3>
+      LLM APIs · AI Agents · Incident Intelligence · AIOps · Operational Automation
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/section-roadmap.svg" width="100%" alt="Weekly AI and SRE roadmap section"/>
+</div>
+
+<table>
+  <tr><th align="center">WEEK</th><th>PROJECT</th><th align="center">STATUS</th></tr>
+  <tr><td align="center">01</td><td>AI-powered SRE Incident Triage Assistant</td><td align="center">✅ Published</td></tr>
+  <tr><td align="center">02</td><td>Kubernetes Failure Diagnosis Agent</td><td align="center">🔜 Next</td></tr>
+  <tr><td align="center">03</td><td>AI Cloud Cost Optimization Advisor</td><td align="center">Planned</td></tr>
+  <tr><td align="center">04</td><td>Intelligent Alert Correlation Engine</td><td align="center">Planned</td></tr>
+  <tr><td align="center">05</td><td>Terraform Plan Risk Analyzer</td><td align="center">Planned</td></tr>
+  <tr><td align="center">06</td><td>AI-powered Postmortem Generator</td><td align="center">Planned</td></tr>
+</table>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/section-connect.svg" width="100%" alt="Connect section"/>
+</div>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/mithuns1986)
+<a href="https://github.com/mithuns1986"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20WORK-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
 
 **Interested in SRE leadership, Platform Engineering, Cloud Infrastructure, FinOps and practical AI-driven operations.**
 
